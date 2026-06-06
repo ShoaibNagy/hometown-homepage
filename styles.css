@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  padding: 7px;
+  text-align: center;
+  overflow: auto;
+}
+
+#hero-section,
+#activity-section,
+#about-section {
+  width: 100%;
+  display: flex;
+}
+
+#hero-section,
+#about-section {
+  height: 33vh;
+  justify-content: center;
+  align-items: center;
+}
+
+#hero-section,
+#activity-section {
+  flex-direction: column;
+}
+
+#hero-section {
+  gap: 20px;
+  background-image: url("images/san-stefano-alexandria.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-blend-mode: overlay;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  text-align: center;
+  color: white;
+}
+
+.title {
+  font-size: 3em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  background-color: rgba(70, 159, 249);
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.subtitle {
+  font-size: 1.5em;
+  text-shadow: 1px 1px 7px rgba(0, 0, 0, 0.7);
+  background-color: rgb(38, 53, 125);
+  padding: 10px 20px;
+}
+
+#activity-section {
+  background-color: #b5d4fe;
+  color: #101123;
+  align-items: center;
+  gap: 20px;
+}
+
+#activity-header {
+  font-size: 25px;
+  margin: 10px auto 0 auto;
+}
+
+.activities {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.activities div .text-header {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 10px
+}
+
+.activity {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.activity-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+#about-section {
+  justify-content: center;
+  align-items: center;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #5ebee7;
+  gap: 20px;
+  padding: 20px;
+  border-bottom: 6px solid #2620cc;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  animation: pulse 3s ease-in-out infinite;
+  transition: all 0.3s ease-in-out;
+}
+
+#personal-image {
+  border-radius: 10px;
+  border: 1px solid #000000;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#about-section .card .card-content p:nth-child(1),
+#about-section .card .card-content p:nth-child(3) {
+  font-weight: bold;
+}
+
+#about-section .card .card-content p:nth-child(2) {
+  display: inline-block;
+  width: 160px;
+}
+
+.personal-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
